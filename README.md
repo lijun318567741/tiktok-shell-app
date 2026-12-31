@@ -16,22 +16,7 @@
 - 包名 `com.lijun.tiktokshell`，版本 1.1。
 
 ## 下载
-仓库里的 `tiktok-shell-v1.1.apk.b64` 是安装包的文本编码版（上传通道只支持文本文件）。还原成安装包：
-
-```bash
-base64 -d tiktok-shell-v1.1.apk.b64 > tiktok-shell-v1.1.apk
-```
-
-也可以在对话里直接向 Muse 索取打包好的 APK。启用自动打包后，Releases 页面会直接提供 APK 下载，见《自动打包说明.md》。
-
-## 构建
-需要 JDK 17 与 Android SDK（platform 34、build-tools 34.0.0）：
-
-```sh
-export ANDROID_SDK_ROOT=/path/to/sdk
-./build.sh
-# 产物：tiktok-shell-v1.1.apk
-```
+下载根目录的 `tiktok-shell-v1.1-debug.apk` 直接安装。
 
 ## 更新记录
 - v1.1：返回按钮 3 秒后自动变淡，不挡画面；长按菜单新增复制链接、分享链接、静音切换；页面进程崩溃自动恢复。
