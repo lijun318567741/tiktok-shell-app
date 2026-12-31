@@ -16,7 +16,13 @@
 - 包名 `com.lijun.tiktokshell`，版本 1.1。
 
 ## 下载
-到本仓库的 Releases 页面下载 `tiktok-shell-v1.1.apk`，或在 Actions 里下载构建产物。
+仓库里的 `tiktok-shell-v1.1.apk.b64` 是安装包的文本编码版（上传通道只支持文本文件）。还原成安装包：
+
+```bash
+base64 -d tiktok-shell-v1.1.apk.b64 > tiktok-shell-v1.1.apk
+```
+
+也可以在对话里直接向 Muse 索取打包好的 APK。启用自动打包后，Releases 页面会直接提供 APK 下载，见《自动打包说明.md》。
 
 ## 构建
 需要 JDK 17 与 Android SDK（platform 34、build-tools 34.0.0）：
